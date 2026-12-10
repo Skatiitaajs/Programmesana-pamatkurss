@@ -32,8 +32,36 @@ def ielasit_jautajumus(cels):
     return jautajumi
 
 
+def uzdot_jautajumus(jautajumi):
+    """Uzdod jautājumus, pārbauda ievadi un atgriež punktu skaitu."""
+    punkti = 0
+    for numurs, jautajums in enumerate(jautajumi, start=1):
+        print(f"\n{numurs}. {jautajums['jautajums']}")
+        print(f"   a) {jautajums['a']}")
+        print(f"   b) {jautajums['b']}")
+        print(f"   c) {jautajums['c']}")
+        atbilde = input("Tava atbilde (a/b/c): ").strip().lower()
+
+        # Prasām vēlreiz, lai nejauša ievades kļūda neatņemtu punktu.
+        while atbilde not in ("a", "b", "c"):
+            print("Ievadi tikai a, b vai c!")
+            atbilde = input("Tava atbilde (a/b/c): ").strip().lower()
+
+        if atbilde == jautajums["pareiza"]:
+            print("Pareizi!")
+            punkti += 1
+        else:
+            pareiza = jautajums["pareiza"]
+            print(f"Nepareizi. Pareizā atbilde: {pareiza}) {jautajums[pareiza]}")
+    return punkti
+
+
 if __name__ == "__main__":
     temas_mape = Path(__file__).resolve().parent.parent
     jautajumi = ielasit_jautajumus(temas_mape / "dati" / "jautajumi_66.csv")
-    print(len(jautajumi))
-    print(jautajumi[0])
+    print(f"Ielādēti {len(jautajumi)} jautājumi.")
+    vards = input("Tavs vārds: ").strip()
+    while vards == "":
+        vards = input("Ievadi vārdu: ").strip()
+    punkti = uzdot_jautajumus(jautajumi)
+    print(f"{vards}, tev ir {punkti} no {len(jautajumi)} punktiem.")
