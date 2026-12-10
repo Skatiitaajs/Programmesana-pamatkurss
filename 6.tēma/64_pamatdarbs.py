@@ -20,7 +20,7 @@ def galvena():
         top = []
 
     print("Pirms papildināšanas:", top)
-    jauns = {"vards": "Drosmīgais", "punkti": 120}
+    jauns = {"vards": "Raivis", "punkti": 120}
     top.append(jauns)
 
     with open(cels, "w", encoding="utf-8") as fails:

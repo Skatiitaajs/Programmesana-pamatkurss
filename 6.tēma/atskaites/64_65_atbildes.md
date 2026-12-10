@@ -4,7 +4,7 @@ No `6.tēma` mapes programmas palaiž ar `python 64.py`, `python 64_pamatdarbs.p
 
 ## 6.4. Rezultātu tabulas
 
-Risinājuma gala programma ir `64.py`. Tā prasa spēlētāja vārdu un punktu skaitu, nolasa saglabātos rezultātus un atjaunina labāko piecinieku. Punktus ievada kā veselu, nenegatīvu skaitli. Vārdu salīdzināšana šajā vienkāršajā variantā ir reģistrjutīga: `Anna` un `anna` ir atšķirīgi vārdi.
+Risinājuma gala programma ir `64.py`. Tā prasa spēlētāja vārdu un punktu skaitu, nolasa saglabātos rezultātus un atjaunina labāko piecinieku. Punktus ievada kā veselu, nenegatīvu skaitli. Vārdu salīdzināšana šajā vienkāršajā variantā ir reģistrjutīga: `Raivis` un `raivis` tiek uztverti kā atšķirīgi spēlētāju apzīmējumi.
 
 ### 1. uzdevums. Faila nolasīšana
 
@@ -14,7 +14,7 @@ Ja fails eksistē, bet tajā nav derīga JSON, rodas `json.JSONDecodeError`. Ši
 
 ### 2. uzdevums. Pievienošana un saglabāšana
 
-Šī posma programma ir `64_pamatdarbs.py`. Tā katrā palaišanā pievieno vienu parauga ierakstu ar vārdu `Drosmīgais` un 120 punktiem. Lai nesajauktu šo eksperimentu ar gala TOP 5, tā izmanto atsevišķu failu `64_pamatdarbs_scores.json`.
+Šī posma programma ir `64_pamatdarbs.py`. Tā katrā palaišanā pievieno vienu parauga ierakstu ar vārdu `Raivis` un 120 punktiem. Lai nesajauktu šo eksperimentu ar gala TOP 5, tā izmanto atsevišķu failu `64_pamatdarbs_scores.json`.
 
 Pārbaudē, sākot bez datu faila, pēc pirmās palaišanas bija **1**, pēc otrās **2**, pēc trešās **3** ieraksti. Komplektā iekļautajā failā jau ir šo trīs palaišanu rezultāts. Nākamā palaišana tam pievienos ceturto ierakstu.
 
@@ -32,23 +32,23 @@ Ar `reverse=False` šos piecus punktu skaitus iegūst augošā secībā: **90, 9
 
 Gala programmā cikls pārbauda, vai šis vārds jau ir saglabāts. Ja ir, punktus maina tikai tad, ja jaunais skaits ir lielāks. Ja vārda vēl nav, pievieno jaunu vārdnīcu.
 
-Pārbaudē Anna ievadīta ar **120**, pēc tam **150**, pēc tam **80** punktiem. Palika viens Annas ieraksts ar **150** punktiem. Vienādu punktu gadījumā agrākais ieraksts nemainās.
+Pārbaudē ar apzīmējumu `Raivis` ievadīti **120**, pēc tam **150**, pēc tam **80** punkti. Palika viens šī spēlētāja ieraksts ar **150** punktiem. Vienādu punktu gadījumā agrākais ieraksts nemainās.
 
-Komplektā esošais `64_scores.json` satur pārbaudes rezultātus ar izdomātiem spēlētāju vārdiem:
+Komplektā esošais `64_scores.json` satur pārbaudes rezultātus ar anonimizētiem spēlētāju apzīmējumiem:
 
 | Vieta | Spēlētājs | Punkti |
 | --- | --- | ---: |
-| 1 | Pēteris | 200 |
-| 2 | Anna | 150 |
-| 3 | Eva | 145 |
-| 4 | Jānis | 95 |
-| 5 | Līga | 90 |
+| 1 | Spēlētājs 5 | 200 |
+| 2 | Raivis | 150 |
+| 3 | Spēlētājs 3 | 145 |
+| 4 | Spēlētājs 2 | 95 |
+| 5 | Spēlētājs 6 | 90 |
 
 Tie demonstrē faila saglabāšanos pēc programmas aizvēršanas. Programmā nav visu agrāko spēļu arhīva: tā saglabā tikai pašreizējo labāko piecinieku.
 
 ## 6.5. Analīze un vizualizācija
 
-Programma `65.py` nolasa `65_scores.json`. Tajā ir tieši desmit uzdevumā dotie rezultāti. Vispirms tiek analizēts pilnais saraksts, pēc tam variants bez zināmā testa ieraksta `Asdf`.
+Programma `65.py` nolasa `65_scores.json`. Tajā saglabātas visu desmit uzdevuma ierakstu punktu vērtības un atkārtošanās biežumi; spēlētāju apzīmējumi ir anonimizēti. Vispirms tiek analizēts pilnais saraksts, pēc tam variants bez zināmā testa ieraksta `TESTS`.
 
 ### 1. uzdevums. Summa, vidējais un biežumi
 
@@ -60,13 +60,13 @@ Pilnajā sarakstā ir 10 ieraksti, tāpēc vidējais ir **915 / 10 = 91,5 punkti
 
 | Vārds | Biežums |
 | --- | ---: |
-| Anna | 3 |
-| Jānis | 2 |
-| Eva | 2 |
-| Marta | 2 |
-| Asdf | 1 |
+| Raivis | 3 |
+| Spēlētājs 2 | 2 |
+| Spēlētājs 3 | 2 |
+| Spēlētājs 4 | 2 |
+| TESTS | 1 |
 
-Izņemot tikai testa ierakstu `Asdf`, paliek 9 ieraksti. Punktu summa nemainās, bet vidējais ir **915 / 9 = 101,666…**, noapaļojot **101,7**. Tas ir aptuveni par **10,2 punktiem** lielāks nekā sākumā. Šeit izņemam `Asdf`, jo uzdevumā tas ir identificēts kā testa ieraksts. Īsta spēlētāja nulles rezultāts būtu jāsaglabā.
+Izņemot tikai testa ierakstu `TESTS`, paliek 9 ieraksti. Punktu summa nemainās, bet vidējais ir **915 / 9 = 101,666…**, noapaļojot **101,7**. Tas ir aptuveni par **10,2 punktiem** lielāks nekā sākumā. Šeit izņemam `TESTS`, jo ar šo apzīmējumu saglabāts uzdevumā norādītais testa ieraksts. Īsta spēlētāja nulles rezultāts būtu jāsaglabā.
 
 `:.1f` parāda skaitli ar vienu ciparu aiz decimālzīmes. Pirms dalīšanas programma pārbauda ierakstu skaitu. Tukšam sarakstam vidējais nav definēts, tāpēc tiek izdrukāts paskaidrojums; `ZeroDivisionError` nerodas.
 
@@ -92,7 +92,7 @@ Kārtojot pēc biežuma dilstoši, secība ir **Mežs (15), Ala (8), Pils (3)**.
 
 ## Pārbaudes
 
-Programmas patiešām palaistas atsevišķā pagaidu mapē. Pārbaudīta pirmā palaišana, trīs atkārtotas saglabāšanas, seši atšķirīgi spēlētāji, labāks un sliktāks atkārtots rezultāts, tukša un nederīga ievade, tukšs un bojāts JSON, abi statistikas varianti un tukšs datu saraksts. Pārbaužu rezultāti un pilna `65.py` izdruka ir `64_65_parbaudes.txt` šajā pašā atskaišu mapē. Pēc failu ceļu precizēšanas visas trīs programmas palaistas arī no citas darba mapes; rezultāti ir `celu_parbaude.txt`.
+Programmas patiešām palaistas atsevišķā pagaidu mapē. Pārbaudīta pirmā palaišana, trīs atkārtotas saglabāšanas, seši atšķirīgi spēlētāji, labāks un sliktāks atkārtots rezultāts, tukša un nederīga ievade, tukšs un bojāts JSON, abi statistikas varianti un tukšs datu saraksts. Pārbaužu rezultāti un anonimizēta pilnās `65.py` izdrukas kopija ir `64_65_parbaudes.txt` šajā pašā atskaišu mapē. Pēc failu ceļu precizēšanas visas trīs programmas palaistas arī no citas darba mapes; rezultāti ir `celu_parbaude.txt`.
 
 ## Uzdevumu avoti
 

@@ -38,21 +38,21 @@ def analizet_punktus(top):
 
 
 def galvena():
-    # 1. uzdevums: nolasa visus desmit uzdevumā dotos rezultātus.
+    # 1. uzdevums: nolasa desmit rezultātus ar nepersoniskiem apzīmējumiem.
     with open(MAPE / "65_scores.json", "r", encoding="utf-8") as fails:
         top = json.load(fails)
 
     print("VISI DOTIE IERAKSTI")
     analizet_punktus(top)
 
-    # Izlaiž tikai uzdevumā norādīto testa ierakstu Asdf.
+    # Izlaiž tikai īpaši atzīmēto testa ierakstu TESTS.
     # Īsta spēlētāja 0 punktus nedrīkst automātiski izmest.
     tirie_dati = []
     for ieraksts in top:
-        if ieraksts["vards"] != "Asdf":
+        if ieraksts["vards"] != "TESTS":
             tirie_dati.append(ieraksts)
 
-    print("\nBEZ TESTA IERAKSTA ASDF")
+    print("\nBEZ TESTA IERAKSTA TESTS")
     analizet_punktus(tirie_dati)
 
     # 2. uzdevums: salīdzina diagrammu ar kolonnas platumu un bez tā.

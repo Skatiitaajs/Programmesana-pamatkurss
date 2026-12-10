@@ -2,7 +2,7 @@
 
 Izveidota 2026. gada 10. decembrī.
 
-[Atvērt stāsta tabulu Google Sheets](https://docs.google.com/spreadsheets/d/19UDOeoLn1ZL8NLox55_SRH2-bbrNJP8Ty1MPG-kA8Zw/edit)
+[Atvērt stāsta tabulu CSV formātā](../62_pasaule.csv)
 
 Darblapā **Pasaule** ir trīs lokācijas: Upes krasts, Meža taka un Observatorijas tornis. Datu apgabals ir **A1:G4**. Pirmajā rindā ir tieši uzdevumam vajadzīgās galvenes:
 

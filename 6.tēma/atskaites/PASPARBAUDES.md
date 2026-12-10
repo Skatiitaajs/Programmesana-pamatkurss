@@ -78,7 +78,7 @@ Avots: [6.4 atkārtojuma tests](https://ebskola.lv/programmesana1/prog1_6/testi/
 | 1. | **Nolasīt → mainīt → ierakstīt.** Esošos rezultātus vispirms ievieto atmiņā, papildina sarakstu un saglabā visu atjaunoto sarakstu. |
 | 2. | **`[]`.** Trūkstošais fails izraisa izņēmumu, kuru apstrādā `except`; programma sāk ar tukšu rezultātu sarakstu. |
 | 3. | **Vienā failā vajadzīgs viens derīgs JSON dokuments ar rezultātu sarakstu.** Ar `"a"` pievienojot vēl vienu pilnu sarakstu, iegūtu divus blakus novietotus sarakstus un nederīgu JSON dokumentu. |
-| 4. | **`Eva`.** Viņas 145 punkti ir lielākais rezultāts, tāpēc dilstošā secībā viņa ir pirmā. |
+| 4. | **3. variants — spēlētājs ar 145 punktiem.** Tas ir lielākais dotais rezultāts, tāpēc dilstošā secībā šis ieraksts ir pirmais. |
 | 5. | **3 atkārtojumi bez kļūdas.** Šķēlums `[:5]` paņem ne vairāk kā piecus pieejamos elementus. |
 
 ## 6.6 nodarbības saite: atkārtojums par 6.5
@@ -88,7 +88,7 @@ Avots: [6.5 atkārtojuma tests](https://ebskola.lv/programmesana1/prog1_6/testi/
 | Nr. | Pareizā atbilde un skaidrojums |
 | --- | --- |
 | 1. | **`120.0`.** Vidējais ir `(120 + 95 + 145) / 3 = 120`; formatējums pievieno vienu ciparu aiz punkta. |
-| 2. | **`2`.** Biežumu vārdnīcā Annas skaitītājs tiek palielināts divas reizes. |
+| 2. | **`2`.** Dotajā piemērā attiecīgais spēlētājs parādās divas reizes, tāpēc biežumu vārdnīcā viņa skaitītājs tiek palielināts divas reizes. |
 | 3. | **`###`.** Virknes reizināšana ar 3 atkārto to trīs reizes. |
 | 4. | **Nosaukumam atvēl vismaz 10 rakstzīmju platu lauku.** Īsāku tekstu papildina ar atstarpēm, tāpēc stabiņus var izlīdzināt. Garāks nosaukums netiek nogriezts. |
 | 5. | **`58%`.** `15 / 26 × 100 = 57,6923…%`; formatējums `:.0f` noapaļo līdz veselam procentu skaitam. |

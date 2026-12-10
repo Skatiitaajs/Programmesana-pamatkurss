@@ -1,6 +1,6 @@
 """
 Viktorīna ar rezultātu tabulu.
-Autors: Raivis Bisters. Datums: 2026-12-10.
+Autors: Raivis. Datums: 2026-12-10.
 Mērķis: nolasīt jautājumus no CSV un saglabāt TOP 5 JSON failā.
 
 Parastajā režīmā ir astoņi jautājumi.

@@ -1,6 +1,6 @@
 # 6. tēma — datu pastāvība un analīze
 
-**Autors: Raivis Bisters.** Sagatavots 2026. gada 10. decembrī.
+**Autors: Raivis.** Sagatavots 2026. gada 10. decembrī.
 
 Risinājumi [ebSkola Programmēšana I 6. tēmai](https://ebskola.lv/programmesana1/prog1_6/prog1_6main): visas sešas nodarbības, papildu uzdevumi, rakstiskie secinājumi un pašpārbaudes jautājumu atbildes. Kods rakstīts 12. klases līmenim ar funkcijām, cikliem, sarakstiem, vārdnīcām un kļūdu apstrādi. Vajadzīgs **Python 3**; papildu pakotnes nav jāinstalē.
 
@@ -45,7 +45,7 @@ python "6.tēma/uzdevumi/66.py"
 
 ## 6.2. Google Sheets stāsta tabula
 
-[Atvērt stāsta tabulu Google Sheets](https://docs.google.com/spreadsheets/d/19UDOeoLn1ZL8NLox55_SRH2-bbrNJP8Ty1MPG-kA8Zw/edit)
+[Atvērt eksportēto stāsta tabulu CSV formātā](62_pasaule.csv)
 
 Tabulā ir trīs paša izveidotas lokācijas: **Upes krasts**, **Meža taka**, **Observatorijas tornis**. Katrai ir divas izvēles, kas ved uz esošu lokāciju. Dati tiešām eksportēti no Google Sheets un salīdzināti ar [62_pasaule.csv](62_pasaule.csv). CSV kopija ļauj izpildīt programmu arī bez pieejas Google kontam.
 
@@ -69,7 +69,7 @@ Pēc spēles programma saglabā piecus labākos rezultātus un izdrukā to vidē
 | [dati/jautajumi_66.csv](dati/jautajumi_66.csv) | [dati/rezultati_66.json](dati/rezultati_66.json) | b, a, b, c, c, b, a, c |
 | [dati/jautajumi_66_pamata.csv](dati/jautajumi_66_pamata.csv) | [dati/rezultati_66_pamata.json](dati/rezultati_66_pamata.json) | b, a, b, c, c |
 
-Viktorīnas rezultātu failos ir **demonstrācijas spēles**: Anna 8 un Jānis 2 punkti parastajā režīmā; Anna 5 un Jānis 1 punkts pamata režīmā. Vārdi ir izmēģinājumu dati. Ja rezultātu JSON izdzēš, programma nākamās spēles beigās to izveido no jauna. Ja fails eksistē, bet nav derīgs JSON, programma paziņo par kļūdu un to nepārraksta.
+Viktorīnas rezultātu failos ir **demonstrācijas spēles**: `Raivis` — 8 un `Spēlētājs 2` — 2 punkti parastajā režīmā; `Raivis` — 5 un `Spēlētājs 2` — 1 punkts pamata režīmā. Izmantots tikai piemēra vārds un nepersonisks spēlētāja apzīmējums. Ja rezultātu JSON izdzēš, programma nākamās spēles beigās to izveido no jauna. Ja fails eksistē, bet nav derīgs JSON, programma paziņo par kļūdu un to nepārraksta.
 
 ## Rakstiskās atbildes un secinājumi
 
@@ -88,9 +88,9 @@ Pašpārbaudes ir atrisinātas šajos failos. Vietnes veidlapas nav iesniegtas, 
 | --- | ---: |
 | Punktu summa | 915 |
 | Vidējais ar visiem 10 ierakstiem | 91,5 |
-| Vidējais bez zināmā testa ieraksta `Asdf` | 101,7 |
-| Annas ierakstu skaits | 3 |
-| Jāņa, Evas un Martas ierakstu skaits katram | 2 |
+| Vidējais bez zināmā testa ieraksta `TESTS` | 101,7 |
+| Apzīmējuma `Raivis` ierakstu skaits | 3 |
+| Apzīmējumu `Spēlētājs 2`, `Spēlētājs 3` un `Spēlētājs 4` ierakstu skaits katram | 2 |
 | Visu lokāciju apmeklējumu summa | 26 |
 | Meža apmeklējumu īpatsvars | 15/26 ≈ 57,7 % |
 
@@ -126,4 +126,4 @@ Pārbaužu pieraksti:
 5. [6.5. Analīze un vizualizācija](https://ebskola.lv/programmesana1/prog1_6/prog1_65)
 6. [6.6. Viktorīna ar rezultātu tabulu un vērtēšanas kritēriji](https://ebskola.lv/programmesana1/prog1_6/prog1_66)
 
-Dotie pieci viktorīnas jautājumi un 6.5. statistikas sākumdati pārņemti no uzdevuma, lai pārbaudes atbilstu prasītajiem piemēriem. Pārējie dati un programmu papildinājumi sagatavoti šim risinājumam.
+Dotie pieci viktorīnas jautājumi un 6.5. statistikas punktu vērtības pārņemti no uzdevuma, lai pārbaudes atbilstu prasītajiem piemēriem. Personvārdi datu piemēros aizstāti ar `Raivis` un nepersoniskiem spēlētāju apzīmējumiem; testa ieraksts nosaukts `TESTS`. Punktu vērtības un atkārtojumu skaits ir saglabāti. Pārējie dati un programmu papildinājumi sagatavoti šim risinājumam.

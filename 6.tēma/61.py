@@ -49,7 +49,7 @@ except FileNotFoundError:
 
 print("\n3. UZDEVUMS: JSON DATU SAGLABĀŠANA")
 dati = {
-    "vards": "Rimpalds",
+    "vards": "Raivis",
     "punkti": 120,
     "materiali": ["koks", "virve", "marķieris"],
 }

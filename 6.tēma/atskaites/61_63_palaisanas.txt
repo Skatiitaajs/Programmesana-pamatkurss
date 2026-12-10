@@ -1,3 +1,5 @@
+Anonimizēts iepriekš veikto pārbaužu pieraksts. Spēlētāju apzīmējumi ir aizstāti; aprēķini un pārbaužu rezultāti nav mainīti.
+
 === python 61.py ===
 1. UZDEVUMS: TEKSTA FAILA IZVEIDE UN NOLASĪŠANA
 Pirmā rinda
@@ -14,7 +16,7 @@ Neesoša faila lasīšanas kļūda: FileNotFoundError
 3. UZDEVUMS: JSON DATU SAGLABĀŠANA
 Faila teksts bez ensure_ascii=False:
 {
-    "vards": "Rimpalds",
+    "vards": "Raivis",
     "punkti": 120,
     "materiali": [
         "koks",

@@ -1,10 +1,12 @@
 66.py neatkarīgu procesa pārbaužu atskaite
 Datums: 2026-12-10
 
+Anonimizēts iepriekš veikto pārbaužu pieraksts. Spēlētāju apzīmējumi ir aizstāti; aprēķini un pārbaužu rezultāti nav mainīti.
+
 Pārbaudes veiktas pagaidu kopijās, palaižot īstu Python procesu. Sagaidāmie punkti noteikti neatkarīgi no programmas punktu skaitīšanas. --jaukt laikā atbildes nosūtītas pēc faktiskā jautājuma nolasīšanas.
 
 IZDEVĀS: --pamata: atbildes " B ", a, b, c, c dod 5/5; vidējais 5.0.
-IZDEVĀS: --pamata: visas a dod 1/5; otrais process saglabā Annas agrāko rezultātu; vidējais 3.0.
+IZDEVĀS: --pamata: visas a dod 1/5; otrais process saglabā Raivja agrāko rezultātu; vidējais 3.0.
 IZDEVĀS: 8 jautājumu režīms: pareizās atbildes dod 8/8, visas a dod 2/8; abi režīmi glabā atsevišķus rezultātus.
 IZDEVĀS: Tukšs un tikai atstarpes saturošs vārds prasa atkārtotu ievadi; vārda malas notīrītas.
 IZDEVĀS: Atbilde x un tukša atbilde prasa atkārtotu ievadi; tās nepatērē jautājumu un neatņem punktu.
@@ -31,7 +33,7 @@ Skolēna pakotnē nav iekļauts šis pārbaudes skripts.
 
 Piegādes paraugfaili
 Abi JSON paraugfaili izveidoti pēc pārbaudēm ar četrām reālām 66.py palaišanām piegādes mapē, katru spēli pabeidzot līdz rezultāta saglabāšanai.
-dati/rezultati_66.json: Anna 8 punkti, Jānis 2 punkti; vidējais 5.0.
-dati/rezultati_66_pamata.json: Anna 5 punkti, Jānis 1 punkts; vidējais 3.0.
-Anna un Jānis šajos failos ir demonstrācijas vārdi. Tie nav reālu lietotāju dati.
+dati/rezultati_66.json: Raivis: 8 punkti; Spēlētājs 2: 2 punkti; vidējais 5.0.
+dati/rezultati_66_pamata.json: Raivis: 5 punkti; Spēlētājs 2: 1 punkts; vidējais 3.0.
+Paraugfailos izmantots vārds Raivis un sintētisks apzīmējums Spēlētājs 2. Tie ir demonstrācijas dati.
 JSON pārbaudīts ar json.load; latviešu garumzīmes ir saglabātas salasāmi.

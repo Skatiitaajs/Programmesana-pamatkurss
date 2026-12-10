@@ -111,7 +111,7 @@ Tabulai pievienotas divas pārbaudes rindas: vienā ID ir `abc`, otrā — tukš
 
 ## Veiktā pārbaude
 
-Visas trīs programmas izpildītas ar Python 3 atsevišķā pagaidu mapē. Pārbaudīti failu faktiskie dati, JSON vienādība, rindu skaits pēc atkārtotas palaišanas, abi neesošo mērķu varianti un bojātu CSV rindu apstrāde. Visas pārbaudes izdevās. Pirmās palaišanas pilnā izvade ir `atskaites/61_63_palaisanas.txt`. Pēc failu ceļu precizēšanas katra programma vēlreiz palaista no citas darba mapes; pārbaude aprakstīta `atskaites/celu_parbaude.txt`.
+Visas trīs programmas izpildītas ar Python 3 atsevišķā pagaidu mapē. Pārbaudīti failu faktiskie dati, JSON vienādība, rindu skaits pēc atkārtotas palaišanas, abi neesošo mērķu varianti un bojātu CSV rindu apstrāde. Visas pārbaudes izdevās. Pirmās palaišanas pilnās izvades anonimizēta kopija ir `atskaites/61_63_palaisanas.txt`. Pēc failu ceļu precizēšanas katra programma vēlreiz palaista no citas darba mapes; pārbaude aprakstīta `atskaites/celu_parbaude.txt`.
 
 ## Uzdevumu avoti
 
