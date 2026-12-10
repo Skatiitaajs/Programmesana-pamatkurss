@@ -4,3 +4,6 @@ Kura funkcija nolasa JSON failu?,json.load,json.dump,print,a
 Kurš datu tips ir 3.14?,int,float,str,b
 Cik baitu ir vienā kibibaitā (KiB)?,100,1000,1024,c
 Kurš režīms pievieno rindu faila beigās?,w,r,a,c
+"Ko izvada len([4, 8, 12])?",2,3,12,b
+Kura metode noņem atstarpes teksta sākumā un beigās?,strip(),append(),sort(),a
+Kāds ir izteiksmes 17 % 5 rezultāts?,3,5,2,c

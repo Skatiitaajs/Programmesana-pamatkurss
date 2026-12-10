@@ -1,0 +1,37 @@
+66.py neatkarīgu procesa pārbaužu atskaite
+Datums: 2026-12-10
+
+Pārbaudes veiktas pagaidu kopijās, palaižot īstu Python procesu. Sagaidāmie punkti noteikti neatkarīgi no programmas punktu skaitīšanas. --jaukt laikā atbildes nosūtītas pēc faktiskā jautājuma nolasīšanas.
+
+IZDEVĀS: --pamata: atbildes " B ", a, b, c, c dod 5/5; vidējais 5.0.
+IZDEVĀS: --pamata: visas a dod 1/5; otrais process saglabā Annas agrāko rezultātu; vidējais 3.0.
+IZDEVĀS: 8 jautājumu režīms: pareizās atbildes dod 8/8, visas a dod 2/8; abi režīmi glabā atsevišķus rezultātus.
+IZDEVĀS: Tukšs un tikai atstarpes saturošs vārds prasa atkārtotu ievadi; vārda malas notīrītas.
+IZDEVĀS: Atbilde x un tukša atbilde prasa atkārtotu ievadi; tās nepatērē jautājumu un neatņem punktu.
+IZDEVĀS: Septiņas atsevišķas spēles ar 1,8,3,7,0,6,5 punktiem: failā tikai [8,7,6,5,3], vidējais 5.8.
+IZDEVĀS: Trūkstošs rezultātu fails tiek atjaunots pēc pabeigtas spēles.
+IZDEVĀS: Palaišana no svešas pašreizējās mapes atrod CSV un saglabā JSON projekta dati mapē.
+IZDEVĀS: --jaukt divās interaktīvās spēlēs: katrs no 8 jautājumiem tieši vienreiz, numuri 1–8, pareizās atbildes joprojām dod 8/8; secība mainās.
+IZDEVĀS: CSV pievienots devītais jautājums bez koda izmaiņām: 9 jautājumi un 9/9 punkti.
+IZDEVĀS: CSV pareizā atbilde " B " tiek normalizēta; rezultāts 8/8.
+IZDEVĀS: CSV robeža nepareiza_galvene: skaidrs paziņojums pirms spēles, nav nepamatota rezultāta.
+IZDEVĀS: CSV robeža nepilna_rinda: skaidrs paziņojums pirms spēles, nav nepamatota rezultāta.
+IZDEVĀS: CSV robeža lieka_kolonna: skaidrs paziņojums pirms spēles, nav nepamatota rezultāta.
+IZDEVĀS: CSV robeža nederiga_atbilde: skaidrs paziņojums pirms spēles, nav nepamatota rezultāta.
+IZDEVĀS: CSV robeža tukss_variants: skaidrs paziņojums pirms spēles, nav nepamatota rezultāta.
+IZDEVĀS: CSV robeža tikai_galvene: skaidrs paziņojums pirms spēles, nav nepamatota rezultāta.
+IZDEVĀS: CSV robeža tukss_csv: skaidrs paziņojums pirms spēles, nav nepamatota rezultāta.
+IZDEVĀS: Trūkstošs jautājumu CSV: skaidrs paziņojums, nav Python kļūdas izdrukas.
+IZDEVĀS: tukss_json: paziņojums par labošanu, fails nav pārrakstīts, spēle netiek sākta.
+IZDEVĀS: bojats_json: paziņojums par labošanu, fails nav pārrakstīts, spēle netiek sākta.
+
+Piezīmes
+Vidējais attiecas uz saglabātā TOP 5 ierakstiem. Tukšs JSON fails nav tas pats, kas derīgs tukšs JSON saraksts []. Bojātu JSON programma saglabā nemainītu un lūdz to izlabot.
+Skolēna pakotnē nav iekļauts šis pārbaudes skripts.
+
+Piegādes paraugfaili
+Abi JSON paraugfaili izveidoti pēc pārbaudēm ar četrām reālām 66.py palaišanām piegādes mapē, katru spēli pabeidzot līdz rezultāta saglabāšanai.
+dati/rezultati_66.json: Anna 8 punkti, Jānis 2 punkti; vidējais 5.0.
+dati/rezultati_66_pamata.json: Anna 5 punkti, Jānis 1 punkts; vidējais 3.0.
+Anna un Jānis šajos failos ir demonstrācijas vārdi. Tie nav reālu lietotāju dati.
+JSON pārbaudīts ar json.load; latviešu garumzīmes ir saglabātas salasāmi.
