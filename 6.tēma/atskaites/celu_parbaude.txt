@@ -1,0 +1,15 @@
+Failu ceļu pārbaude — 2026-12-10
+
+Metode: sešas programmas ar to datiem nokopētas pagaidu mapē ar nosaukumu 6.tēma.
+Katra programma palaista vienu reizi, termināļa darba mapei atrodoties atsevišķā tukšā mapē ārpus šīs kopijas.
+Programmas izmanto Path(__file__).resolve().parent un nemaina procesa darba mapi.
+
+61.py: IZDEVĀS — teksta un JSON faili saglabāti blakus programmai; 61_dati.txt ir 3 rindas, papildināmajā failā 10.
+62.py: IZDEVĀS — CSV nolasīts, mērķis 99 pamanīts un testa kopija salabota tajā pašā mapē.
+63.py: IZDEVĀS — CSV atrasts, ielādētas 3 derīgas lokācijas.
+64.py: IZDEVĀS — esošais TOP 5 nolasīts un atjaunināts blakus programmai.
+64_pamatdarbs.py: IZDEVĀS — esošajiem trim parauga ierakstiem pievienots ceturtais tajā pašā JSON failā.
+65.py: IZDEVĀS — pareizais JSON nolasīts; saglabāti vidējie 91.5 un 101.7.
+
+Ārpus programmu kopijas izveidoto failu skaits: 0.
+Gatavā komplekta sākotnējie datu faili pārbaudē nav mainīti.

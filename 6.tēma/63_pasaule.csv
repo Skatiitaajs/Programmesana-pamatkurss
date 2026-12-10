@@ -1,0 +1,6 @@
+id,nosaukums,teksts,izvele_a,merkis_a,izvele_b,merkis_b
+1,Upes krasts,"Tu atrodi vecu karti, kas rāda ceļu uz pazudušu observatoriju.",Iet uz meža taku,2,Pārbaudīt torni,3
+ 2 ,Meža taka,"Starp priedēm redzi norādi uz torni, bet aiz muguras dzirdi upi.",Kāpt tornī,3,Atgriezties pie upes,1
+3,Observatorijas tornis,"Torņa augšā atrodas teleskops, un pa logu redzama upe.",Nokāpt uz meža taku,2,Doties pie upes,1
+abc,Bojātā lokācija,Šī rinda pārbauda kļūdas apstrādi.,Atgriezties,1,Iet uz mežu,2
+,Vieta bez numura,Šai rindai trūkst id.,Atgriezties,1,Iet uz torni,3

@@ -1,0 +1,58 @@
+6.4. un 6.5. reālu programmu palaišanu pārbaude
+2026-12-10
+
+6.4.1: neesošam failam bez apstrādes rodas FileNotFoundError.
+6.4.2: trīs 64_pamatdarbs.py palaišanas dod 1, 2 un 3 derīgus JSON ierakstus.
+6.4.3: pēc sešu dažādu spēlētāju ievades saglabāti 5 labākie: 200, 145, 120, 95, 90.
+6.4.3: reverse=False maina secību uz 90, 95, 120, 145, 200; [:5] ar trim ierakstiem atgriež 3.
+6.4. papildu: Annas 120 → 150 → 80 dod vienu ierakstu ar 150 punktiem.
+6.4. ievade: tukšs vārds, teksts punktu vietā un negatīvs skaitlis tiek noraidīti.
+6.4. kļūdu apstrāde: gan tukšs, gan nederīgs JSON fails tiek apstrādāts bez avārijas.
+6.5.1: 10 ieraksti, summa 915, vidējais 91.5; bez Asdf 9 ieraksti, summa 915, vidējais 101.7.
+6.5.1: biežumi Anna 3, Jānis 2, Eva 2, Marta 2, Asdf 1; īsta spēlētāja 0 punktus saglabā.
+6.5. tukša saraksta pārbaude: programma paziņo, ka vidējo nevar aprēķināt, un turpina bez dalīšanas ar nulli.
+6.5.2–3 un papildu: stabiņu garumi 15, 8, 3; dilstošā secība Mežs, Ala, Pils; īpatsvars 57.7 %, kopsumma 26.
+
+65.py pilnā izdruka:
+
+VISI DOTIE IERAKSTI
+Ierakstu skaits: 10
+Punktu summa: 915
+Vidējais punktu skaits: 91.5
+Vārdu biežumi:
+Anna: 3
+Jānis: 2
+Eva: 2
+Marta: 2
+Asdf: 1
+
+BEZ TESTA IERAKSTA ASDF
+Ierakstu skaits: 9
+Punktu summa: 915
+Vidējais punktu skaits: 101.7
+Vārdu biežumi:
+Anna: 3
+Jānis: 2
+Eva: 2
+Marta: 2
+
+DIAGRAMMA AR NOSAUKUMA PLATUMU 10
+Mežs       ############### (15)
+Ala        ######## (8)
+Pils       ### (3)
+
+DIAGRAMMA BEZ NORĀDĪTA PLATUMA
+Mežs ############### (15)
+Ala ######## (8)
+Pils ### (3)
+
+SECINĀJUMS
+Visbiežāk izvēlētā vieta ir Mežs: 15 no 26 gadījumiem jeb 57.7 %.
+Šie skaitļi rāda izvēļu biežumu, bet vieni paši neizskaidro iemeslu.
+Ieteikums: papildināt pili ar jaunu uzdevumu un pēc tam salīdzināt tās apmeklējumu īpatsvaru ar iepriekšējo.
+
+DIAGRAMMA DILSTOŠĀ SECĪBĀ
+Mežs       ############### (15)
+Ala        ######## (8)
+Pils       ### (3)
+Kopā: 26
